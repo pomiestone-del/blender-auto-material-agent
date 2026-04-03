@@ -1,0 +1,19 @@
+# 统一换行符：checkout 时按平台转换，提交时统一使用 LF
+* text=auto
+
+# Python 源码强制 LF
+*.py text eol=lf
+
+# JSON / TOML / Markdown 强制 LF
+*.json text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+
+# 二进制文件不做换行符转换
+*.blend binary
+*.fbx   binary
+*.glb   binary
+*.gltf  binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
